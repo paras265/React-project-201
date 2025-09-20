@@ -1,0 +1,51 @@
+
+
+.dealoftheweek {
+  background: #f6f2ef; /* soft, elegant background */
+  padding: 60px 30px;
+  text-align: center;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  width: 90%;
+  /* height: auto; */
+  margin: 60px auto;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease-in-out;
+}
+
+.dealoftheweek:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+}
+
+.dealoftheweek h3 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #4a2e24;
+}
+
+.dealoftheweek p {
+  font-size: 1.1rem;
+  color: #5a4e4b;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.dealoftheweek button {
+  background-color: #92614c;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.dealoftheweek button:hover {
+  background-color: #7a503e;
+  transform: scale(1.05);
+}
+

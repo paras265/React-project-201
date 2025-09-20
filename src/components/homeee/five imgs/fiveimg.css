@@ -1,0 +1,45 @@
+.imgcontainer {
+  display: flex;
+  flex-direction: row;
+  gap: 0;
+  padding: 0;
+  margin: 0;
+  overflow-y: hidden;
+  overflow-x: hidden;
+}
+
+/* Image wrapper for overlay effect */
+.imgcontainer img {
+  flex: 1;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  margin: 0;
+  padding: 0;
+  transition: transform 0.4s ease-in-out, filter 0.4s ease-in-out;
+  cursor: pointer;
+}
+
+/* Zoom and dim on hover */
+.imgcontainer img:hover {
+  transform: scale(1.05);
+  filter: brightness(85%);
+}
+
+/* Stack images vertically on small screens */
+@media (max-width: 768px) {
+  .imgcontainer {
+    flex-direction: column;
+  }
+}
+
+.text-box h6 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.parah p {
+  font-size: 1.1rem;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}

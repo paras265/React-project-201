@@ -1,0 +1,59 @@
+.carousal-main-container {
+  width: 100vw;
+  position: relative; /* Ensures caption positions inside */
+  overflow: hidden;
+}
+
+.carousal-img {
+    width: 100%;
+    height: auto;
+}
+
+.hero-btn {
+  background-color: #92614c;
+  color: #fff;
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.hero-btn:hover {
+  background-color: #7a503e;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+.hero-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.carousal-captions{
+ 
+
+  position: relative;
+  
+  text-align: center;
+  z-index: 100;
+
+  width: 100%;
+  padding: 0 20px;  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+ 
+}
+
+.carousal-captions h3,
+.carousal-captions p {
+  color: #000;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.6);
+}
+
+

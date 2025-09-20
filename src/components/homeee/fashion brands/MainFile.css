@@ -1,0 +1,36 @@
+.logo-scroll-container {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  background: #fff;
+  padding: 20px 0;
+  position: relative;
+}
+
+.logo-track {
+  display: flex;
+  width: calc(250px * 12); /* adjust based on logos */
+  animation: scroll 25s linear infinite;
+}
+
+.logo {
+  height: 80px;
+  margin: 0 60px;
+  transition: transform 0.4s ease, filter 0.4s ease;
+  cursor: pointer;
+}
+
+.logo:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 5px 10px rgba(0,0,0,0.3));
+}
+
+/* Infinite scroll keyframes */
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}

@@ -1,0 +1,127 @@
+/* Opening Animation */
+@keyframes slideFromRight {
+  from {
+    left: 100%;
+    opacity: 0;
+    transform: translate(0%, -50%);
+  }
+  to {
+    left: 50%;
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Closing Animation */
+@keyframes slideToRight {
+  from {
+    left: 50%;
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+  to {
+    left: 100%;
+    opacity: 0;
+    transform: translate(0%, -50%);
+  }
+}
+
+.login-modal {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  width: 380px;
+  background: #f8f6f3;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 30px 25px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.5);
+  color: #2c2c2c;
+  transform: translate(-50%, -50%);
+}
+
+/* Apply animations dynamically */
+.login-modal.open {
+  animation: slideFromRight 0.4s ease-out forwards;
+}
+
+.login-modal.close {
+  animation: slideToRight 0.4s ease-in forwards;
+}
+
+@keyframes slideFromRight {
+  from {
+    left: 100%;
+    opacity: 0;
+    transform: translate(0%, -50%);
+  }
+  to {
+    left: 50%;
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+.close-btn {
+  position: absolute !important;
+  top: 12px;
+  right: 12px;
+  color: #bbb !important;
+}
+
+.modal-title {
+  text-align: center;
+  font-weight: bold;
+  color: #bfa14a; /* muted champagne gold */
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #7d7d7d;
+  margin-bottom: 15px;
+}
+
+.error-text {
+  color: #d94f4f;
+  text-align: center;
+  font-size: 0.85rem;
+  margin-top: 8px;
+}
+
+.login-btn {
+  margin-top: 15px !important;
+  background: linear-gradient(135deg, #c8ad55, #bfa14a) !important; /* gradient champagne gold */
+  color: #fff !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  border: none !important;
+  box-shadow: 0 2px 8px rgba(191, 161, 74, 0.4);
+}
+
+.login-btn:hover {
+  background: linear-gradient(135deg, #bfa14a, #a68e38) !important;
+}
+
+.create-account {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 0.85rem;
+  color: #7d7d7d;
+}
+
+.create-account a {
+  color: #bfa14a;
+  text-decoration: none;
+}
+
+.links {
+  text-align: right;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translate(-50%, -48%); }
+  to { opacity: 1; transform: translate(-50%, -50%); }
+}

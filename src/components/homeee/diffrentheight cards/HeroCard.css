@@ -1,0 +1,126 @@
+.hero-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  width: 100%;
+  background-color: white;
+  gap: 20px;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  height: auto;
+}
+
+.hero-box {
+  position: relative;
+  overflow: hidden;
+}
+
+.left-box {
+  flex-basis: 60%; /* 60% width */
+  height: 600px;     /* custom height */
+}
+
+.right-box {
+  flex-basis: 40%; /* 40% width */
+  height: 450px;     /* custom height */
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit:contain;
+}
+
+.hero-text {
+  position: absolute;
+  bottom: 40px;
+  left: 30px;
+  color: black;
+  font-family: 'Helvetica Neue', sans-serif;
+}
+
+.hero-text h1 {
+  font-size: 32px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+.hero-text h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #92614c;
+  transition: width 0.3s ease;
+}
+.hero-text h1:hover {
+ color: #92614c;
+}
+
+
+.see-more {
+  margin-top: 10px;
+  display: inline-block;
+  position: relative;
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  font-size: 16px;
+  padding-bottom: 3px;
+  transition: color 0.3s ease;
+}
+
+/* Animated underline */
+.see-more::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #92614c;
+  transition: width 0.3s ease;
+}
+
+/* Hover effect */
+.see-more:hover {
+  color: #92614c;
+}
+
+/* Animate underline on hover */
+.see-more:hover::after {
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .left-box,
+  .right-box {
+    width: 100%;
+    height: auto;
+    flex-basis: auto;
+  }
+
+  .hero-image {
+    height: auto;
+  }
+
+  .hero-text {
+    bottom: 20px;
+    left: 20px;
+  }
+
+  .hero-text h1 {
+    font-size: 24px;
+  }
+
+  .see-more {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,38 @@
+
+/*----------------------------------------------- MobileBottomNav--------------------------------------- */
+/* Bottom nav container */
+.bottom-nav{
+  background-color: #fff !important; /* white background */
+  border-top: 1px solid #eee; /* subtle top border */
+}
+
+/* Each action item */
+.bottom-nav .MuiBottomNavigationAction-root {
+  color: #000 !important; /* default text color */
+  font-size: 0.75rem !important;
+  font-weight: 500 !important;
+  min-width: 60px !important;
+}
+
+/* Icon inside each item */
+.bottom-nav .MuiBottomNavigationAction-root .MuiSvgIcon-root {
+  font-size: 1.4rem !important; /* slightly bigger icons */
+  margin-bottom: 2px;
+}
+
+/* Selected (active) state */
+.bottom-nav .Mui-selected {
+  color: #9c614d !important; /* Lumei brown accent color */
+}
+
+/* Optional: subtle hover effect */
+.bottom-nav .MuiBottomNavigationAction-root:hover {
+  background-color: rgba(156, 97, 77, 0.05) !important;
+}
+
+/* Mobile-only styling safeguard */
+@media (min-width: 993px) {
+  .bottom-nav {
+    display: none !important;
+  }
+}
